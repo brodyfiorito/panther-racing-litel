@@ -34,7 +34,7 @@ If a subsystem you expected to find described here is absent, it is probably eit
 
 <!-- 3D render: isometric top view of the assembled board -->
 <p align="center">
-  <img src="docs/images/relay.png" alt="LiTel 3D render — isometric view" width="700">
+  <img src="relay.png" alt="LiTel 3D render — isometric view" width="700">
 </p>
 <p align="center"><em>Fig. 1 — Assembled board in Altium.</em></p>
 
